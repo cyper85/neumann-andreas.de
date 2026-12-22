@@ -2,5 +2,12 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "config:recommended"
+  ],
+  "packageRules": [
+    {
+      "description": "Bootstrap 5.3 lässt sich mit Sass 2 nicht übersetzen",
+      "matchPackageNames": ["sass"],
+      "allowedVersions": "<2"
+    }
   ]
 }
