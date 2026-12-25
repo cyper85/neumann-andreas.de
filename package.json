@@ -13,8 +13,8 @@
     "build": "node build.js"
   },
   "dependencies": {
-    "@fontsource/lato": "^5.3.0",
-    "@fontsource/montserrat": "^5.3.0",
+    "@fontsource/lato": "^6.0.0",
+    "@fontsource/montserrat": "^6.0.0",
     "bootstrap": "^5.3.8"
   },
   "devDependencies": {
